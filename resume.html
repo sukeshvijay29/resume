@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume — Your Name</title>
+  <style>
+    :root{--accent:#0b74de;--muted:#6b7280;--bg:#f7f7fb;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.45;color:#0f172a;background:var(--bg);padding:24px}
+    .container{max-width:900px;margin:0 auto}
+    .card{background:var(--card);border-radius:12px;padding:28px;box-shadow:0 6px 22px rgba(12,18,38,0.08)}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:12px;flex:0 0 96px;background:linear-gradient(135deg,var(--accent),#7dd3fc);display:grid;place-items:center;color:white;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:24px}
+    .sub{color:var(--muted);margin-top:4px}
+    .contact{margin-left:auto;text-align:right}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef6ff;color:var(--accent);font-weight:600;margin-left:6px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-top:20px}
+    .section{margin-bottom:18px}
+    h2{font-size:15px;margin:0 0 10px 0}
+    p.lead{margin:0;color:#111827}
+    ul{margin:0;padding-left:18px}
+    .muted{color:var(--muted);font-size:14px}
+    .skill{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .skill > span:first-child{font-weight:600}
+    .bar{height:8px;background:#eef2ff;border-radius:999px;overflow:hidden;flex:1;margin-left:10px;margin-right:10px}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#60a5fa)}
+    .experience{margin-bottom:14px}
+    .job{padding:12px;border-radius:10px;background:#fbfdff;border:1px solid rgba(15,23,42,0.02)}
+    .meta{font-size:13px;color:var(--muted)}
+    .download{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    @media (max-width:880px){.grid{grid-template-columns:1fr;}.contact{text-align:left;margin-top:12px}}
+    @media print{body{padding:0;background:white} .card{box-shadow:none;border-radius:0} .download,.pill{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" id="resume-card">
+      <header>
+        <div class="avatar" aria-hidden="true">YN</div>
+        <div>
+          <h1 id="name">Sukesh Vijay <span class="pill">Intern — Software Development</span></h1>
+          <div class="sub">Bangalore — sukeshvijay29@gmail.com · 7892192440 · LinkedIn: linkedin.com/in/sukesh-vijay-2ab784360</div>
+        </div>
+        <div class="contact muted">
+          <div><strong id="email">sukeshvijay29@gmail.com</strong></div>
+          <div id="phone">7892192440</div>
+        </div>
+      </header>
+
+      <div class="grid">
+        <!-- Left / main column -->
+        <main>
+          <section class="section">
+            <h2>Summary</h2>
+            <p class="lead">Enthusiastic software engineering intern passionate about learning real-world development practices. Interested in Java, web technologies, and building scalable applications. Strong problem‑solving mindset and eager to contribute to production-level projects. Comfortable working in cross-functional teams and mentoring juniors.</p>
+          </section>
+
+          <section class="section">
+            <h2>Experience</h2>
+            <article class="experience">
+              <div class="job">
+                <div style="display:flex;justify-content:space-between;align-items:start">
+                  <div>
+                    <strong>Intern — Software Development</strong>
+                    <div class="meta">Tech Innovators Pvt. Ltd. — <span class="muted">June 2024 — Present</span></div>
+                  </div>
+                  <div class="meta">Bangalore, India</div>
+                </div>
+                <ul style="margin-top:8px" class="muted">
+                  <li>Assisting in developing and debugging Java-based backend modules.</li>
+                  <li>Working closely with senior developers to implement REST APIs and improve system performance.</li>
+                  <li>Collaborating with cross-functional teams to test and document features.</li>
+                </ul>
+              </div>
+            </article>
+          </section>
+
+          <section class="section">
+            <h2>Projects</h2>
+            <div class="job" style="padding:12px; margin-bottom:8px;">
+              <strong>Job Portal Web Application</strong>
+              <div class="muted">A responsive job portal built using HTML, CSS, and JavaScript, featuring job listings, search filters, and user-friendly UI.</div>
+            </div>
+          </section>
+
+          
+
+          <section class="section">
+            <h2>Education</h2>
+            <div class="job" style="padding:12px">
+              <strong>Bachelor of Technology in Computer Science</strong>
+              <div class="muted">Dayananda Sagar University — 2024 — 2028</div>
+            </div>
+          </section>
+        </main>
+
+        <!-- Right / side column -->
+        <aside>
+          <section class="section">
+            <h2>Skills</h2>
+            <div class="skill"><span>JavaScript</span><div class="bar" aria-hidden="true"><i style="width:90%"></i></div></div>
+            <div class="skill"><span>React</span><div class="bar" aria-hidden="true"><i style="width:85%"></i></div></div>
+            <div class="skill"><span>Node.js</span><div class="bar" aria-hidden="true"><i style="width:80%"></i></div></div>
+            <div class="skill"><span>Java</span><div class="bar" aria-hidden="true"><i style="width:70%"></i></div></div>
+          </section>
+
+          <section class="section">
+            <h2>Certifications</h2>
+            <div class="muted">Infosys Java Springboard — 2024</div>
+          </section>
+
+          <section class="section">
+            <h2>Languages</h2>
+            <div class="muted">English · Kannada</div>
+          </section>
+
+          <section class="section">
+            <h2>Contact</h2>
+            <div class="muted">you@example.com · +91 98765 43210</div>
+            <div style="margin-top:10px">
+              <a class="download" href="#" id="downloadBtn">Download HTML</a>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Download the current HTML as a single-file .html
+    document.getElementById('downloadBtn').addEventListener('click', function(e){
+      e.preventDefault();
+      const doc = document.documentElement.outerHTML;
+      const blob = new Blob([doc], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = (document.getElementById('name').textContent || 'resume').trim().replace(/\s+/g,'-') + '.html';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    // Optional: small helper to replace placeholder data (you can customize here)
+    function replaceData(data){
+      if(data.name) document.getElementById('name').childNodes[0].nodeValue = data.name + ' ';
+      if(data.email) document.getElementById('email').textContent = data.email;
+      if(data.phone) document.getElementById('phone').textContent = data.phone;
+      if(data.title) document.querySelector('.pill').textContent = data.title;
+      if(data.initials) document.querySelector('.avatar').textContent = data.initials;
+    }
+    // Example: replaceData({name:'Sukesh Kumar',email:'sukesh@example.com',phone:'+91 98xxxx',title:'Backend Engineer',initials:'SK'});
+  </script>
+</body>
+</html>
